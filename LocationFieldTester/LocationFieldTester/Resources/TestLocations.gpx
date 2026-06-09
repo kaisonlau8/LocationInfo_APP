@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="LocationFieldTester">
+  <wpt lat="39.908722" lon="116.397499">
+    <name>Tiananmen</name>
+  </wpt>
+  <wpt lat="31.230416" lon="121.473701">
+    <name>Shanghai Bund</name>
+  </wpt>
+  <wpt lat="22.543096" lon="114.057865">
+    <name>Shenzhen Civic Center</name>
+  </wpt>
+</gpx>

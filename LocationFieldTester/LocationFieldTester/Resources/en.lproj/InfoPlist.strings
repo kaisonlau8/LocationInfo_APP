@@ -1,0 +1,5 @@
+CFBundleDisplayName = "LocationInfo";
+NSLocationWhenInUseUsageDescription = "LocationInfo displays all Core Location fields returned by the system, including simulated-location source markers.";
+NSLocationAlwaysAndWhenInUseUsageDescription = "Used to record location field changes in the background for internal testing only.";
+"NSLocationTemporaryUsageDescriptionDictionary.LocationFieldTesting" = "Temporary full accuracy is needed to compare reduced vs. full precision location fields during testing.";
+NSBluetoothAlwaysUsageDescription = "Used to detect nearby iBeacons and display proximity / RSSI fields.";

@@ -1,0 +1,41 @@
+{
+  "location" : {
+    "accuracyAuthorization" : "full",
+    "altitude" : 0,
+    "authorizationStatus" : "使用期间 (authorizedWhenInUse)",
+    "capturedAt" : "2026-06-09T09:59:10Z",
+    "coordinateValid" : true,
+    "course" : -1,
+    "courseValid" : false,
+    "ellipsoidalAltitude" : 0,
+    "horizontalAccuracy" : 5,
+    "id" : "3ED3F6C9-832B-496A-8AD7-565B42BD4933",
+    "latitude" : 31.190082465395488,
+    "locationDescription" : "<+31.19008247,+121.43238377> +\/- 5.00m (speed -1.00 mps \/ course -1.00) @ 6\/9\/26, 17:58:21 China Standard Time",
+    "longitude" : 121.43238376977351,
+    "managerConfig" : {
+      "activityTypeRawValue" : 1,
+      "allowsBackgroundLocationUpdates" : false,
+      "desiredAccuracy" : -1,
+      "distanceFilter" : -1,
+      "headingFilter" : 1,
+      "pausesLocationUpdatesAutomatically" : false,
+      "showsBackgroundLocationIndicator" : true
+    },
+    "sourceInformation" : {
+      "isProducedByAccessory" : false,
+      "isSimulatedBySoftware" : true
+    },
+    "speed" : -1,
+    "speedValid" : false,
+    "timestamp" : "2026-06-09T09:58:21Z",
+    "updateChannel" : "delegate",
+    "verticalAccuracy" : -1
+  },
+  "meta" : {
+    "appVersion" : "1.0.0",
+    "deviceModel" : "iPhone (iOS)",
+    "iosVersion" : "26.5",
+    "updateChannel" : "delegate"
+  }
+}

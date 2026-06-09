@@ -1,0 +1,5 @@
+CFBundleDisplayName = "LocationInfo";
+NSLocationWhenInUseUsageDescription = "LocationInfo 用于测试和展示 Core Location 返回的全部定位字段，包括模拟定位来源标记。";
+NSLocationAlwaysAndWhenInUseUsageDescription = "用于在后台持续记录定位字段变化，仅供内部测试。";
+"NSLocationTemporaryUsageDescriptionDictionary.LocationFieldTesting" = "测试需要临时精确位置，以对比降低精度与全精度字段差异。";
+NSBluetoothAlwaysUsageDescription = "用于检测附近 iBeacon 并展示 proximity / RSSI 等字段。";
